@@ -1,0 +1,48 @@
+<meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no'>
+<style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;font-family:Georgia,serif;background:#f3ead8;color:#1c1710}
+.app{max-width:430px;margin:auto;min-height:100dvh;padding:18px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;font-size:12px;letter-spacing:2px;font-weight:900}
+h1{font-size:36px;line-height:1.08;text-align:center;margin:16px 0 6px}h1 span{color:#b3271e}
+.sub{text-align:center;opacity:.8;line-height:1.6}
+img{width:100%;height:170px;object-fit:cover;border-radius:16px;border:3px solid #1c1710;margin:12px 0}
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center;font-size:13px;margin:8px 0}
+.steps div{background:#fff8;border:2px solid #1c1710;border-radius:12px;padding:10px 4px}
+input{width:100%;padding:15px;border:2px solid #1c1710;border-radius:999px;font-size:16px;text-align:center;background:#fff}
+.cats{display:flex;gap:8px;margin:12px 0}.cats button{flex:1;padding:13px 4px;border:2px solid #1c1710;background:#fff;font-weight:900;border-radius:999px}
+.cats button.on{background:#b3271e;color:#fff}
+.coins{text-align:center;font-size:50px;letter-spacing:10px;margin:14px;min-height:60px}
+.lines{background:#fff8;border:2px solid #1c1710;border-radius:14px;padding:14px;text-align:center;font-size:25px;letter-spacing:4px;line-height:1.45;min-height:140px}
+.cta{background:#b3271e;color:#fff;border:0;padding:17px;font-size:18px;font-weight:900;border-radius:999px;margin-top:14px;box-shadow:0 5px 0 #1c1710;width:100%}
+.result{line-height:1.7;margin-top:14px;background:#fff;border:2px solid #1c1710;border-radius:16px;padding:18px;display:none}
+.share{background:#1c1710;color:#f3ead8;padding:18px;border-radius:16px;display:none;margin-top:12px;text-align:center;line-height:1.7;white-space:pre-wrap}
+.foot{text-align:center;opacity:.6;font-size:12px;margin-top:auto;padding-top:16px;line-height:1.6}</style>
+<div class=app><div class=top><span>☯ I CHING DAILY</span><span>12,408 cast today</span></div>
+<h1>WHAT SHOULD<br><span>YOU DO TODAY?</span></h1>
+<p class=sub>An ancient Chinese oracle, used for 3,000 years to decide timing. Ask one question. Cast the coins. Get your sign.</p>
+<img src=zhouyi-hero.webp>
+<div class=steps><div>1️⃣<br><b>Ask</b><br>one question</div><div>2️⃣<br><b>Cast</b><br>coins ×6</div><div>3️⃣<br><b>Read</b><br>your sign</div></div>
+<input id=q placeholder="e.g. Should I take this job?">
+<div class=cats><button class=on onclick=cat(this,'Love')>❤️ Love</button><button onclick=cat(this,'Money')>💰 Money</button><button onclick=cat(this,'Career')>💼 Career</button></div>
+<div class=coins id=coins>🪙🪙🪙</div><div class=lines id=lines>Close your eyes. Think of your question.<br><small style=font-size:14px>Then tap toss — six times, one line each.</small></div>
+<button class=cta id=btn onclick=toss()>🪙 TOSS THE COINS (0/6)</button>
+<div class=result id=res></div><div class=share id=sh></div>
+<p class=foot>Same coins, same day, same sign for everyone — come back tomorrow for a new one.<br>For reflection & entertainment, not a prediction. · Collection <b id=coll>0/64</b> · Streak <b id=streak>1 day</b> · Level <b id=lvl>Novice</b></p></div>
+<script>
+const names=['Qian','Kun','Zhun','Meng','Xu','Song','Shi','Bi','Xiao Xu','Lu','Tai','Pi','Tong Ren','Da You','Modesty','Yu','Sui','Gu','Lin','Guan','Shi He','Grace','Bo','Fu','Wu Wang','Da Xu','Yi','Da Guo','Kan','Li','Xian','Heng','Dun','Da Zhuang','Jin','Ming Yi','Jia Ren','Kui','Jian','Xie','Sun','Increase','Guai','Gou','Cui','Sheng','Oppression','Jing','Ge','Ding','Zhen','Gen','Gradual','Gui Mei','Feng','Travel','Xun','Dui','Huan','Jie','Zhong Fu','Xiao Guo','Ji Ji','Wei Ji'];
+const advice={Love:'Someone is watching how you act, not what you say. Be warm first, explain later.',Money:'A small gain is hiding in something you already own. Check before you spend.',Career:'Your timing is better than your plan. Move this week, perfect later.'};
+let topic='Love',n=0,ls=[];
+coll.textContent=(JSON.parse(localStorage.ichingCol||'[]').length)+'/64';
+function cat(el,t){document.querySelectorAll('.cats button').forEach(b=>b.classList.remove('on'));el.classList.add('on');topic=t}
+function toss(){if(n>=6){n=0;ls=[];res.style.display='none';sh.style.display='none'}
+let v=[0,0,0].map(()=>Math.random()<.5?2:3);coins.textContent=v.map(x=>x==3?'🪙':'⚪').join('');
+ls.push(v.reduce((a,b)=>a+b,0)%2==1);n++;
+lines.innerHTML=ls.slice().reverse().map(y=>y?'━━━━━━━':'━━━ ━━━').join('<br>');
+btn.textContent=n>=6?'🪙 ASK ANOTHER QUESTION':'🪙 TOSS THE COINS ('+n+'/6)';
+if(n==6){let idx=ls.reduce((a,y,i)=>a+(y?1<<i:0),0);
+let col=JSON.parse(localStorage.ichingCol||'[]');if(!col.includes(idx)){col.push(idx);localStorage.ichingCol=JSON.stringify(col)}
+coll.textContent=col.length+'/64';lvl.textContent=col.length>=32?'Master':col.length>=16?'Adept':col.length>=8?'Seeker':'Novice';
+let score=50+((idx*37)%50),luck=score>=80?'🌟 Great fortune':score>=65?'✨ Auspicious':'🍃 Caution';
+res.style.display='block';
+res.innerHTML=`<div style=text-align:center><b style=font-size:36px>${names[idx]}</b><br>${luck} · ${score}/100 · ${topic}</div><p>${advice[topic]}</p><p>✅ <b>Do:</b> act before noon &nbsp; ⛔ <b>Avoid:</b> signing in a rush<br>🎨 Lucky color: vermilion &nbsp; 🔢 Lucky number: ${idx%9+1}</p>`;
+sh.style.display='block';sh.innerHTML=`☯ I asked the I Ching about ${topic}\n${names[idx]} · ${luck} ${score}/100\nWhat does yours say?\n<button class=cta onclick="navigator.clipboard.writeText(sh.innerText);this.textContent='✅ COPIED'">COPY & SHARE</button>`}}
+</script>

@@ -1,0 +1,3 @@
+# I Ching Daily
+Free daily I Ching hexagram reading. Ask a question about love, money or career, toss three coins six times, get one of 64 hexagrams with fortune score and advice. No sign-up, 1 minute, for reflection and entertainment.
+https://iching-daily.vercel.app/

@@ -1,3 +1,70 @@
 # I Ching Daily
 Free daily I Ching hexagram reading. Ask a question about love, money or career, toss three coins six times, get one of 64 hexagrams with fortune score and advice. No sign-up, 1 minute, for reflection and entertainment.
 https://iching-daily.vercel.app/
+
+## All 64 hexagrams
+Index: https://iching-daily.vercel.app/hexagrams.html
+- Hexagram 1 Qian: Heaven: pure creative force, lead with strength https://iching-daily.vercel.app/hexagram-1-qian.html
+- Hexagram 2 Kun: Earth: receptive ground, support and endure https://iching-daily.vercel.app/hexagram-2-kun.html
+- Hexagram 3 Zhun: Sprouting: beginnings struggle, gather help https://iching-daily.vercel.app/hexagram-3-zhun.html
+- Hexagram 4 Meng: Youthful folly: learn before acting https://iching-daily.vercel.app/hexagram-4-meng.html
+- Hexagram 5 Xu: Waiting: nourish while timing ripens https://iching-daily.vercel.app/hexagram-5-xu.html
+- Hexagram 6 Song: Conflict: step back from argument https://iching-daily.vercel.app/hexagram-6-song.html
+- Hexagram 7 Shi: The Army: discipline and order win https://iching-daily.vercel.app/hexagram-7-shi.html
+- Hexagram 8 Bi: Holding together: unity brings fortune https://iching-daily.vercel.app/hexagram-8-bi.html
+- Hexagram 9 Xiao Xu: Small taming: gentle restraint, clouds gather https://iching-daily.vercel.app/hexagram-9-xiao-xu.html
+- Hexagram 10 Lu: Treading: walk carefully, courtesy protects https://iching-daily.vercel.app/hexagram-10-lu.html
+- Hexagram 11 Tai: Peace: heaven and earth meet, harmony https://iching-daily.vercel.app/hexagram-11-tai.html
+- Hexagram 12 Pi: Standstill: blocked flow, conserve energy https://iching-daily.vercel.app/hexagram-12-pi.html
+- Hexagram 13 Tong Ren: Fellowship: openness with others succeeds https://iching-daily.vercel.app/hexagram-13-tong-ren.html
+- Hexagram 14 Da You: Great possession: abundance, share wisely https://iching-daily.vercel.app/hexagram-14-da-you.html
+- Hexagram 15 Modesty: Modesty: humility is honored https://iching-daily.vercel.app/hexagram-15-modesty.html
+- Hexagram 16 Yu: Enthusiasm: joy moves people https://iching-daily.vercel.app/hexagram-16-yu.html
+- Hexagram 17 Sui: Following: adapt to the current https://iching-daily.vercel.app/hexagram-17-sui.html
+- Hexagram 18 Gu: Repairing decay: fix what was neglected https://iching-daily.vercel.app/hexagram-18-gu.html
+- Hexagram 19 Lin: Approach: opportunity draws near https://iching-daily.vercel.app/hexagram-19-lin.html
+- Hexagram 20 Guan: Contemplation: observe before deciding https://iching-daily.vercel.app/hexagram-20-guan.html
+- Hexagram 21 Shi He: Biting through: decisive action clears obstacles https://iching-daily.vercel.app/hexagram-21-shi-he.html
+- Hexagram 22 Grace: Grace: beauty in small things https://iching-daily.vercel.app/hexagram-22-grace.html
+- Hexagram 23 Bo: Splitting apart: let go of what crumbles https://iching-daily.vercel.app/hexagram-23-bo.html
+- Hexagram 24 Fu: Return: the turning point, renewal https://iching-daily.vercel.app/hexagram-24-fu.html
+- Hexagram 25 Wu Wang: Innocence: act without ulterior motive https://iching-daily.vercel.app/hexagram-25-wu-wang.html
+- Hexagram 26 Da Xu: Great taming: store strength for later https://iching-daily.vercel.app/hexagram-26-da-xu.html
+- Hexagram 27 Yi: Nourishment: feed body and mind https://iching-daily.vercel.app/hexagram-27-yi.html
+- Hexagram 28 Da Guo: Great exceeding: the beam bends, act now https://iching-daily.vercel.app/hexagram-28-da-guo.html
+- Hexagram 29 Kan: Water: danger repeated, keep flowing https://iching-daily.vercel.app/hexagram-29-kan.html
+- Hexagram 30 Li: Fire: clarity, cling to what is bright https://iching-daily.vercel.app/hexagram-30-li.html
+- Hexagram 31 Xian: Influence: attraction, hearts respond https://iching-daily.vercel.app/hexagram-31-xian.html
+- Hexagram 32 Heng: Duration: steady commitment endures https://iching-daily.vercel.app/hexagram-32-heng.html
+- Hexagram 33 Dun: Retreat: withdraw with dignity https://iching-daily.vercel.app/hexagram-33-dun.html
+- Hexagram 34 Da Zhuang: Great power: strength with restraint https://iching-daily.vercel.app/hexagram-34-da-zhuang.html
+- Hexagram 35 Jin: Progress: the sun rises, advance https://iching-daily.vercel.app/hexagram-35-jin.html
+- Hexagram 36 Ming Yi: Darkening of light: hide your brightness, wait https://iching-daily.vercel.app/hexagram-36-ming-yi.html
+- Hexagram 37 Jia Ren: The family: order at home first https://iching-daily.vercel.app/hexagram-37-jia-ren.html
+- Hexagram 38 Kui: Opposition: differences, small steps agree https://iching-daily.vercel.app/hexagram-38-kui.html
+- Hexagram 39 Jian: Obstruction: the mountain blocks, turn inward https://iching-daily.vercel.app/hexagram-39-jian.html
+- Hexagram 40 Xie: Deliverance: release, forgive and move https://iching-daily.vercel.app/hexagram-40-xie.html
+- Hexagram 41 Sun: Decrease: less is more, simplify https://iching-daily.vercel.app/hexagram-41-sun.html
+- Hexagram 42 Increase: Increase: give and grow https://iching-daily.vercel.app/hexagram-42-increase.html
+- Hexagram 43 Guai: Breakthrough: speak truth clearly https://iching-daily.vercel.app/hexagram-43-guai.html
+- Hexagram 44 Gou: Coming to meet: temptation approaches, stay grounded https://iching-daily.vercel.app/hexagram-44-gou.html
+- Hexagram 45 Cui: Gathering: people assemble, lead gently https://iching-daily.vercel.app/hexagram-45-cui.html
+- Hexagram 46 Sheng: Pushing upward: steady climb succeeds https://iching-daily.vercel.app/hexagram-46-sheng.html
+- Hexagram 47 Oppression: Oppression: exhausted, inner strength remains https://iching-daily.vercel.app/hexagram-47-oppression.html
+- Hexagram 48 Jing: The well: the source never dries https://iching-daily.vercel.app/hexagram-48-jing.html
+- Hexagram 49 Ge: Revolution: change is necessary https://iching-daily.vercel.app/hexagram-49-ge.html
+- Hexagram 50 Ding: The cauldron: transformation nourishes https://iching-daily.vercel.app/hexagram-50-ding.html
+- Hexagram 51 Zhen: Arousing thunder: shock awakens https://iching-daily.vercel.app/hexagram-51-zhen.html
+- Hexagram 52 Gen: Keeping still: meditation, stop and see https://iching-daily.vercel.app/hexagram-52-gen.html
+- Hexagram 53 Gradual: Gradual progress: step by step like geese https://iching-daily.vercel.app/hexagram-53-gradual.html
+- Hexagram 54 Gui Mei: Marrying maiden: patience in union https://iching-daily.vercel.app/hexagram-54-gui-mei.html
+- Hexagram 55 Feng: Abundance: peak fullness, act before decline https://iching-daily.vercel.app/hexagram-55-feng.html
+- Hexagram 56 Travel: The wanderer: travel light, be courteous https://iching-daily.vercel.app/hexagram-56-travel.html
+- Hexagram 57 Xun: The gentle wind: penetrate softly https://iching-daily.vercel.app/hexagram-57-xun.html
+- Hexagram 58 Dui: Joyful lake: shared happiness https://iching-daily.vercel.app/hexagram-58-dui.html
+- Hexagram 59 Huan: Dispersion: dissolve rigidity https://iching-daily.vercel.app/hexagram-59-huan.html
+- Hexagram 60 Jie: Limitation: boundaries create freedom https://iching-daily.vercel.app/hexagram-60-jie.html
+- Hexagram 61 Zhong Fu: Inner truth: sincerity moves even fish https://iching-daily.vercel.app/hexagram-61-zhong-fu.html
+- Hexagram 62 Xiao Guo: Small exceeding: small deeds, great care https://iching-daily.vercel.app/hexagram-62-xiao-guo.html
+- Hexagram 63 Ji Ji: After completion: order achieved, guard it https://iching-daily.vercel.app/hexagram-63-ji-ji.html
+- Hexagram 64 Wei Ji: Before completion: almost there, careful finish https://iching-daily.vercel.app/hexagram-64-wei-ji.html
